@@ -116,5 +116,3 @@ Programdan çıkmak için Enter tuşuna basın...
 
 ---
 
-## 🔒 Lisans
-Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır. Dilediğiniz gibi kullanabilir, geliştirebilir veya paylaşabilirsiniz.
